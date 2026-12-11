@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="./1.js"></script>
+    <h1>Shopping Bill</h1>
+    <p>Calculate your shopping total instantly</p>
+    <hr>
+    <h3>Product Price</h3>
+    <input id="price" onkeyup="handleInput1(event)">
+    <h3>Quantity</h3>
+    <input id="quan" onkeyup="handleInput2(event)">
+    <h3>Select Discount</h3>
+    <input id="dis" onkeyup="handleInput3(event)">
+    <br>
+    <button id="click" onclick="handleResult()">Generate Bill</button>
+    <h3>Your Bill</h3>
+    <h4>Product Price</h4>
+    <p id="price">0</p>
+    <h4>Quantity</h4>
+    <p id="quantity">0</p>
+    <h4>Subtotal</h4>
+    <p id="sub">0</p>
+    <h4>Discount</h4>
+    <p id="discount">0</p>
+    <h1>Final Amount</h1>
+    <p id="final">0</p>
+</body>
+</html>

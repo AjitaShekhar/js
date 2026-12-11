@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="./1.js"></script>
+    <h1>CALCULATOR</h1>
+    <input id="1st" onkeyup="handleInput1(event)">
+    <select id="op">
+        <option>+</option>
+        <option>-</option>
+        <option>*</option>
+        <option>/</option>
+    </select>
+    <input id="2nd" onkeyup="handleInput2(event)">
+    <button onclick="handleResult()">Calculate</button>
+    <div id="output">0</div>
+</body>
+</html>
